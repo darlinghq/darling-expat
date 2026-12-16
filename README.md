@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/expat/tree/expat-26
+https://github.com/apple-oss-distributions/expat/tree/expat-47
 
 ## Updating Source
 
